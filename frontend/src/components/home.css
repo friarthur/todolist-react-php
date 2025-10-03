@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", arial;
+}
+
+:root {
+  --text-primary: #0e0d0d;
+  --primary-color: #5e0f92;
+  --secondary-color: #8e44ad;
+  --accent-color: #9b59b6;
+  --background-light: #f8f9fa;
+  --background-dark: #2c3e50;
+  --success-color: #27ae60;
+  --warning-color: #f39c12;
+  --error-color: #e74c3c;
+  --text-muted: #7f8c8d;
+}
+
+/* Container principal centralizado */
+.border {
+  border: 2px solid var(--text-muted);
+  margin: 5% auto; /* centraliza horizontalmente e dá margem vertical */
+  padding: 20px;
+  max-width: 500px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos */
+h2 {
+  color: var(--primary-color);
+  font-size: 2.5rem; /* antes você colocou 50hv, corrigi para rem */
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: var(--background-dark);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Formulário */
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#form label {
+  font-weight: 500;
+}
+
+#form input {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid var(--text-muted);
+}
+
+#form button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#form button:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Lista de tarefas */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  background-color: var(--background-light);
+  border: 1px solid var(--text-muted);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+li:hover {
+  background-color: var(--accent-color);
+  color: white;
+  transform: translateX(5px);
+}
+
+strong {
+  color: var(--primary-color);
+}
+
+em {
+  color: var(--secondary-color);
+  font-style: normal;
+}
